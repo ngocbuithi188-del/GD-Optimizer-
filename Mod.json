@@ -1,0 +1,35 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "android32": "2.2091",
+    "android64": "2.2091"
+  },
+  "version": "v1.0.0",
+  "id": "yourname.fps-boost-240",
+  "name": "FPS Boost 240",
+  "developer": "yourname",
+  "description": "Tuỳ chỉnh FPS (tối đa 240) và tối ưu hiệu năng mà không thay đổi đồ hoạ.",
+  "settings": {
+    "fps": {
+      "type": "int",
+      "name": "FPS",
+      "description": "Số khung hình mỗi giây (30 - 240).",
+      "default": 240,
+      "min": 30,
+      "max": 240,
+      "control": { "slider": true, "input": true }
+    },
+    "reapply": {
+      "type": "bool",
+      "name": "Giữ FPS ổn định",
+      "description": "Áp dụng lại FPS khi vào menu / màn chơi.",
+      "default": true
+    },
+    "no-depth": {
+      "type": "bool",
+      "name": "Tắt Depth Test (thử nghiệm)",
+      "description": "Giảm tải GPU. Nếu lỗi hiển thị, hãy tắt lại.",
+      "default": false
+    }
+  }
+}
